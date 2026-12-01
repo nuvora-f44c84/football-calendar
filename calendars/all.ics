@@ -61,13 +61,14 @@ CATEGORIES:AC米兰
 END:VEVENT
 BEGIN:VEVENT
 UID:milan-6a31e7efc63e9a4df43c917d@football-calendar.ricadre.github.io
-DTSTAMP:20260925T214811Z
+DTSTAMP:20261201T064709Z
 CREATED:20260908T063456Z
-LAST-MODIFIED:20260925T214811Z
-SEQUENCE:4
+LAST-MODIFIED:20261201T064709Z
+SEQUENCE:5
 DTSTART:20261130T194500Z
 DTEND:20261130T214500Z
-SUMMARY:【客场】卡利亚里 vs AC米兰｜意甲 · 第13轮
+SUMMARY:【已结束】【客场】卡利亚里 0–1 AC米兰｜意甲 · 
+ 第13轮
 LOCATION:Unipol Domus
 DESCRIPTION:卡利亚里（主） vs AC米兰（客）\n主客：AC米兰
  客场\n意甲 · 第13轮\n开球（北京时间）：2026-12-01 03:45\n
@@ -75,23 +76,11 @@ DESCRIPTION:卡利亚里（主） vs AC米兰（客）\n主客：AC米兰
  馆说明：米兰官网赛程列示场馆\n赛程来源：https://www.acm
  ilan.com/en/season/active/schedule/all\n场馆来源：https://www.acmilan
  .com/en/season/active/schedule/all\n日历预留120分钟；实际终场
- 时间可能变化。
+ 时间可能变化。\n终场比分：卡利亚里 0–1 AC米兰
 URL:https://www.acmilan.com/en/season/active/schedule/all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:AC米兰
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【客场】卡利亚里 vs AC米兰｜意甲 · 第13轮\n12
- 月01日 03:45 北京时间\nUnipol Domus
-TRIGGER:-PT24300S
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【客场】卡利亚里 vs AC米兰｜意甲 · 第13轮\n12
- 月01日 03:45 北京时间\nUnipol Domus
-TRIGGER:-PT1800S
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:milan-6a31e7edc63e9a4df43c9131@football-calendar.ricadre.github.io
