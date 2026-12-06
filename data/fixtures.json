@@ -1,27 +1,6 @@
 {
   "games": [
     {
-      "id": "milan-6a31e7f1c63e9a4df43c91c9",
-      "team": "milan",
-      "start": "2026-11-22T17:00:00Z",
-      "date": "2026-11-22",
-      "tentative": false,
-      "home": "AC米兰",
-      "away": "弗罗西诺内",
-      "competition": "意甲 · 第12轮",
-      "venue": "圣西罗球场（San Siro / Giuseppe Meazza）",
-      "venue_note": "米兰官网赛程列示场馆",
-      "venue_source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "status": "Played",
-      "home_score": 5,
-      "away_score": 1,
-      "presentation_revision": "c1c114740daaf881321c",
-      "sequence": 6,
-      "modified": "2026-11-22T22:26:05Z",
-      "created": "2026-09-08T06:34:56Z"
-    },
-    {
       "id": "milan-6a957edbaf5945385cfd8339",
       "team": "milan",
       "start": "2026-11-26T17:45:00Z",
@@ -616,10 +595,10 @@
     }
   ],
   "source_success": {
-    "milan": "2026-12-06T10:49:44Z",
+    "milan": "2026-12-06T19:13:50Z",
     "lanzhou": "2026-11-21T15:16:39Z"
   },
-  "checked_at": "2026-12-06T10:49:44Z",
+  "checked_at": "2026-12-06T19:13:50Z",
   "errors": {
     "lanzhou": "No Lanzhou match pages could be read: "
   },
