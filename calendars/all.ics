@@ -60,13 +60,14 @@ CATEGORIES:AC米兰
 END:VEVENT
 BEGIN:VEVENT
 UID:milan-6a31e7edc63e9a4df43c9131@football-calendar.ricadre.github.io
-DTSTAMP:20260925T214811Z
+DTSTAMP:20261207T012809Z
 CREATED:20260908T063456Z
-LAST-MODIFIED:20260925T214811Z
-SEQUENCE:4
+LAST-MODIFIED:20261207T012809Z
+SEQUENCE:5
 DTSTART:20261206T194500Z
 DTEND:20261206T214500Z
-SUMMARY:【主场】AC米兰 vs 帕尔马｜意甲 · 第14轮
+SUMMARY:【已结束】【主场】AC米兰 1–0 帕尔马｜意甲 · 第
+ 14轮
 LOCATION:圣西罗球场（San Siro / Giuseppe Meazza）
 DESCRIPTION:AC米兰（主） vs 帕尔马（客）\n主客：AC米兰主
  场\n意甲 · 第14轮\n开球（北京时间）：2026-12-07 03:45\n开
@@ -74,23 +75,12 @@ DESCRIPTION:AC米兰（主） vs 帕尔马（客）\n主客：AC米兰主
  n Siro / Giuseppe Meazza）\n场馆说明：米兰官网赛程列示场馆
  \n赛程来源：https://www.acmilan.com/en/season/active/schedule/all\n
  场馆来源：https://www.acmilan.com/en/season/active/schedule/all\n日
- 历预留120分钟；实际终场时间可能变化。
+ 历预留120分钟；实际终场时间可能变化。\n终场比分：AC
+ 米兰 1–0 帕尔马
 URL:https://www.acmilan.com/en/season/active/schedule/all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:AC米兰
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【主场】AC米兰 vs 帕尔马｜意甲 · 第14轮\n12月07
- 日 03:45 北京时间\n圣西罗球场（San Siro / Giuseppe Meazza）
-TRIGGER:-PT24300S
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【主场】AC米兰 vs 帕尔马｜意甲 · 第14轮\n12月07
- 日 03:45 北京时间\n圣西罗球场（San Siro / Giuseppe Meazza）
-TRIGGER:-PT1800S
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:milan-6a957ed8af5945385cfd81d0@football-calendar.ricadre.github.io
