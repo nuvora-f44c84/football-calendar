@@ -12,30 +12,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 URL:https://nuvora-f44c84.github.io/football-calendar/calendars/all.ics
 BEGIN:VEVENT
-UID:milan-6a957edbaf5945385cfd8339@football-calendar.ricadre.github.io
-DTSTAMP:20261127T003134Z
-CREATED:20260908T063456Z
-LAST-MODIFIED:20261127T003134Z
-SEQUENCE:4
-DTSTART:20261126T174500Z
-DTEND:20261126T194500Z
-SUMMARY:【已结束】【客场】奥林匹亚科斯 2–4 AC米兰｜欧
- 联杯 · 第5轮
-LOCATION:Stadio Georgios Karaiskákis
-DESCRIPTION:奥林匹亚科斯（主） vs AC米兰（客）\n主客：AC
- 米兰客场\n欧联杯 · 第5轮\n开球（北京时间）：2026-11-27 
- 01:45\n开球（意大利时间）：2026-11-26 18:45\n场馆：Stadio Geo
- rgios Karaiskákis\n场馆说明：米兰官网赛程列示场馆\n赛程
- 来源：https://www.acmilan.com/en/season/active/schedule/all\n场馆来
- 源：https://www.acmilan.com/en/season/active/schedule/all\n日历预留1
- 20分钟；实际终场时间可能变化。\n终场比分：奥林匹亚
- 科斯 2–4 AC米兰
-URL:https://www.acmilan.com/en/season/active/schedule/all
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:AC米兰
-END:VEVENT
-BEGIN:VEVENT
 UID:milan-6a31e7efc63e9a4df43c917d@football-calendar.ricadre.github.io
 DTSTAMP:20261201T064709Z
 CREATED:20260908T063456Z
@@ -84,13 +60,14 @@ CATEGORIES:AC米兰
 END:VEVENT
 BEGIN:VEVENT
 UID:milan-6a957ed8af5945385cfd81d0@football-calendar.ricadre.github.io
-DTSTAMP:20260914T014631Z
+DTSTAMP:20261211T041950Z
 CREATED:20260908T063456Z
-LAST-MODIFIED:20260914T014631Z
-SEQUENCE:3
+LAST-MODIFIED:20261211T041950Z
+SEQUENCE:4
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
-SUMMARY:【主场】AC米兰 vs 桑德兰｜欧联杯 · 第6轮
+SUMMARY:【已结束】【主场】AC米兰 3–0 桑德兰｜欧联杯 · 
+ 第6轮
 LOCATION:圣西罗球场（San Siro / Giuseppe Meazza）
 DESCRIPTION:AC米兰（主） vs 桑德兰（客）\n主客：AC米兰主
  场\n欧联杯 · 第6轮\n开球（北京时间）：2026-12-11 04:00\n
@@ -98,23 +75,12 @@ DESCRIPTION:AC米兰（主） vs 桑德兰（客）\n主客：AC米兰主
  （San Siro / Giuseppe Meazza）\n场馆说明：米兰官网赛程列示
  场馆\n赛程来源：https://www.acmilan.com/en/season/active/schedule/a
  ll\n场馆来源：https://www.acmilan.com/en/season/active/schedule/all\n
- 日历预留120分钟；实际终场时间可能变化。
+ 日历预留120分钟；实际终场时间可能变化。\n终场比分：
+ AC米兰 3–0 桑德兰
 URL:https://www.acmilan.com/en/season/active/schedule/all
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:AC米兰
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【主场】AC米兰 vs 桑德兰｜欧联杯 · 第6轮\n12月
- 11日 04:00 北京时间\n圣西罗球场（San Siro / Giuseppe Meazza）
-TRIGGER:-PT25200S
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:【主场】AC米兰 vs 桑德兰｜欧联杯 · 第6轮\n12月
- 11日 04:00 北京时间\n圣西罗球场（San Siro / Giuseppe Meazza）
-TRIGGER:-PT1800S
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:milan-6a31e7eac63e9a4df43c90e5@football-calendar.ricadre.github.io
