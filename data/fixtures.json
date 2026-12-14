@@ -76,10 +76,12 @@
       "venue_note": "米兰官网赛程列示场馆",
       "venue_source": "https://www.acmilan.com/en/season/active/schedule/all",
       "source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "status": "Fixture",
+      "status": "Played",
+      "home_score": 1,
+      "away_score": 1,
       "presentation_revision": "c1c114740daaf881321c",
-      "sequence": 4,
-      "modified": "2026-09-25T21:48:11Z",
+      "sequence": 5,
+      "modified": "2026-12-14T08:14:29Z",
       "created": "2026-09-08T06:34:56Z"
     },
     {
@@ -578,12 +580,12 @@
     }
   ],
   "source_success": {
-    "milan": "2026-12-13T18:22:43Z",
+    "milan": "2026-12-14T08:14:29Z",
     "lanzhou": "2026-11-21T15:16:39Z"
   },
-  "checked_at": "2026-12-13T18:22:43Z",
+  "checked_at": "2026-12-14T08:14:29Z",
   "errors": {
-    "lanzhou": "No Lanzhou match pages could be read: "
+    "lanzhou": "Lanzhou listing contains no identifiable fixtures"
   },
   "crosscheck_status": "ok"
 }
