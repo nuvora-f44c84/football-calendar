@@ -1,27 +1,6 @@
 {
   "games": [
     {
-      "id": "milan-6a31e7efc63e9a4df43c917d",
-      "team": "milan",
-      "start": "2026-11-30T19:45:00Z",
-      "date": "2026-11-30",
-      "tentative": false,
-      "home": "卡利亚里",
-      "away": "AC米兰",
-      "competition": "意甲 · 第13轮",
-      "venue": "Unipol Domus",
-      "venue_note": "米兰官网赛程列示场馆",
-      "venue_source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "status": "Played",
-      "home_score": 0,
-      "away_score": 1,
-      "presentation_revision": "c1c114740daaf881321c",
-      "sequence": 5,
-      "modified": "2026-12-01T06:47:09Z",
-      "created": "2026-09-08T06:34:56Z"
-    },
-    {
       "id": "milan-6a31e7edc63e9a4df43c9131",
       "team": "milan",
       "start": "2026-12-06T19:45:00Z",
@@ -580,10 +559,10 @@
     }
   ],
   "source_success": {
-    "milan": "2026-12-14T08:14:29Z",
+    "milan": "2026-12-15T05:36:52Z",
     "lanzhou": "2026-11-21T15:16:39Z"
   },
-  "checked_at": "2026-12-14T08:14:29Z",
+  "checked_at": "2026-12-15T05:36:52Z",
   "errors": {
     "lanzhou": "Lanzhou listing contains no identifiable fixtures"
   },
