@@ -1,9 +1,30 @@
 {
   "source": "https://pub.fotmob.com/prod/pub/api/v2/calendar/team/8564.ics",
-  "checked_at": "2026-12-15T05:36:52Z",
-  "status": "ok",
-  "compared": 7,
-  "official_time_pending": 19,
-  "differences": [],
+  "checked_at": "2026-12-16T01:33:17Z",
+  "status": "warning",
+  "compared": 9,
+  "official_time_pending": 17,
+  "differences": [
+    {
+      "id": "milan-6a31e7dec63e9a4df43c8f68",
+      "home": "AC米兰",
+      "away": "都灵",
+      "official_start": "2027-01-17T17:00:00Z",
+      "reference_start": "2027-01-17T17:30:00Z",
+      "reference_status": "",
+      "official_source": "https://www.acmilan.com/en/season/active/schedule/all",
+      "reference_source": "https://www.fotmob.com/match/5749830"
+    },
+    {
+      "id": "milan-6a31e7dbc63e9a4df43c8f1c",
+      "home": "弗罗西诺内",
+      "away": "AC米兰",
+      "official_start": "2027-01-24T17:00:00Z",
+      "reference_start": "2027-01-24T17:30:00Z",
+      "reference_status": "",
+      "official_source": "https://www.acmilan.com/en/season/active/schedule/all",
+      "reference_source": "https://www.fotmob.com/match/5749844"
+    }
+  ],
   "unmatched": []
 }
