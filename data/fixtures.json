@@ -559,10 +559,10 @@
     }
   ],
   "source_success": {
-    "milan": "2026-12-18T21:05:13Z",
+    "milan": "2026-12-19T00:24:53Z",
     "lanzhou": "2026-11-21T15:16:39Z"
   },
-  "checked_at": "2026-12-18T21:05:13Z",
+  "checked_at": "2026-12-19T00:24:53Z",
   "errors": {
     "lanzhou": "Lanzhou listing contains no identifiable fixtures"
   },
