@@ -1,27 +1,6 @@
 {
   "games": [
     {
-      "id": "milan-6a31e7edc63e9a4df43c9131",
-      "team": "milan",
-      "start": "2026-12-06T19:45:00Z",
-      "date": "2026-12-06",
-      "tentative": false,
-      "home": "AC米兰",
-      "away": "帕尔马",
-      "competition": "意甲 · 第14轮",
-      "venue": "圣西罗球场（San Siro / Giuseppe Meazza）",
-      "venue_note": "米兰官网赛程列示场馆",
-      "venue_source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "status": "Played",
-      "home_score": 1,
-      "away_score": 0,
-      "presentation_revision": "c1c114740daaf881321c",
-      "sequence": 5,
-      "modified": "2026-12-07T01:28:09Z",
-      "created": "2026-09-08T06:34:56Z"
-    },
-    {
       "id": "milan-6a957ed8af5945385cfd81d0",
       "team": "milan",
       "start": "2026-12-10T20:00:00Z",
@@ -561,10 +540,10 @@
     }
   ],
   "source_success": {
-    "milan": "2026-12-20T19:33:47Z",
+    "milan": "2026-12-20T22:47:19Z",
     "lanzhou": "2026-11-21T15:16:39Z"
   },
-  "checked_at": "2026-12-20T19:33:47Z",
+  "checked_at": "2026-12-20T22:47:19Z",
   "errors": {
     "lanzhou": "Lanzhou listing contains no identifiable fixtures"
   },
