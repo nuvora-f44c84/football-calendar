@@ -1,27 +1,6 @@
 {
   "games": [
     {
-      "id": "milan-6a957ed8af5945385cfd81d0",
-      "team": "milan",
-      "start": "2026-12-10T20:00:00Z",
-      "date": "2026-12-10",
-      "tentative": false,
-      "home": "AC米兰",
-      "away": "桑德兰",
-      "competition": "欧联杯 · 第6轮",
-      "venue": "圣西罗球场（San Siro / Giuseppe Meazza）",
-      "venue_note": "米兰官网赛程列示场馆",
-      "venue_source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "source": "https://www.acmilan.com/en/season/active/schedule/all",
-      "status": "Played",
-      "home_score": 3,
-      "away_score": 0,
-      "presentation_revision": "c1c114740daaf881321c",
-      "sequence": 4,
-      "modified": "2026-12-11T04:19:50Z",
-      "created": "2026-09-08T06:34:56Z"
-    },
-    {
       "id": "milan-6a31e7eac63e9a4df43c90e5",
       "team": "milan",
       "start": "2026-12-13T19:45:00Z",
@@ -540,10 +519,10 @@
     }
   ],
   "source_success": {
-    "milan": "2026-12-24T16:23:48Z",
+    "milan": "2026-12-24T21:28:21Z",
     "lanzhou": "2026-11-21T15:16:39Z"
   },
-  "checked_at": "2026-12-24T16:23:48Z",
+  "checked_at": "2026-12-24T21:28:21Z",
   "errors": {
     "lanzhou": "Lanzhou listing contains no identifiable fixtures"
   },
