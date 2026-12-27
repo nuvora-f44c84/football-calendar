@@ -519,10 +519,10 @@
     }
   ],
   "source_success": {
-    "milan": "2026-12-27T10:05:27Z",
+    "milan": "2026-12-27T16:56:36Z",
     "lanzhou": "2026-11-21T15:16:39Z"
   },
-  "checked_at": "2026-12-27T10:05:27Z",
+  "checked_at": "2026-12-27T16:56:36Z",
   "errors": {
     "lanzhou": "No Lanzhou match pages could be read: "
   },
