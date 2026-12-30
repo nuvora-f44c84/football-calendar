@@ -148,6 +148,53 @@ class MatchdayRegressionTests(unittest.TestCase):
         for body in [self.detail().replace('广州蒲公英','其他球队'),self.detail(home='?')]:
             with self.assertRaises(ValueError):cal.parse_lanzhou_detail(self.lanzhou_game(),body,{})
 
+    def test_offseason_skips_expired_results_without_a_warning(self):
+        now = cal.dt('2026-12-30T00:00:00Z')
+        expired = self.lanzhou_game(status='Played')
+        for previous in ([], [expired]):
+            with self.subTest(prior_count=len(previous)):
+                with patch.object(cal, 'fetch', return_value=self.listing()) as fetch:
+                    self.assertEqual(cal.get_lanzhou({}, previous=previous, now=now), ([], []))
+                fetch.assert_called_once_with(cal.LANZHOU)
+
+    def test_history_only_listing_still_checks_known_upcoming_match(self):
+        now = cal.dt('2026-12-30T00:00:00Z')
+        old = self.lanzhou_game(id='lanzhou-2', start='2027-01-03T08:00:00Z',
+                                date='2027-01-03', source='https://www.henduoqiu.com/bisai/2')
+        with patch.object(cal, 'fetch', side_effect=[self.listing(), RuntimeError('offline')]) as fetch:
+            games, errors = cal.get_lanzhou({}, previous=[old], now=now)
+        fetch.assert_called_with(old['source'])
+        self.assertIn('offline', '; '.join(errors))
+        self.assertEqual([g['id'] for g in games], [old['id']])
+        self.assertEqual(games[0]['start'], old['start'])
+        self.assertFalse(games[0]['tentative'])
+
+    def test_unrecognizable_listing_is_not_offseason(self):
+        wrong_team = self.listing().replace('兰州陇原竞技', '其他球队', 1)
+        for html in (wrong_team, '<h1>兰州陇原竞技</h1><div>未知结构</div>'):
+            with self.subTest(html=html), patch.object(cal, 'fetch', return_value=html):
+                with self.assertRaises(ValueError):
+                    cal.get_lanzhou({}, now=self.now)
+
+    def test_listing_outage_is_not_offseason(self):
+        with patch.object(cal, 'fetch', side_effect=RuntimeError('offline')):
+            with self.assertRaisesRegex(RuntimeError, 'offline'):
+                cal.get_lanzhou({}, now=self.now)
+
+    def test_listing_outage_warns_even_when_known_detail_succeeds(self):
+        old = self.lanzhou_game()
+        now = cal.dt('2026-09-14T00:00:00Z')
+        with patch.object(cal, 'fetch', side_effect=[RuntimeError('offline'), self.detail()]):
+            games, errors = cal.get_lanzhou({}, previous=[old], now=now)
+        self.assertIn('offline', '; '.join(errors))
+        self.assertEqual(games[0]['status'], 'Played')
+
+    def test_failed_recent_result_lookup_is_not_offseason(self):
+        now = cal.dt('2026-09-14T00:00:00Z')
+        with patch.object(cal, 'fetch', side_effect=[self.listing(), RuntimeError('offline')]):
+            with self.assertRaisesRegex(ValueError, 'offline'):
+                cal.get_lanzhou({}, now=now)
+
     def test_known_match_is_polled_when_absent_from_team_page(self):
         old=self.lanzhou_game()
         with patch.object(cal,'parse_lanzhou_list',return_value=[]),patch.object(cal,'fetch',side_effect=lambda url:self.detail() if '/bisai/' in url else 'list') as fetch:

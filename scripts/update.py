@@ -191,6 +191,10 @@ def get_lanzhou(venues,fixture_dir=None,previous=(),now=None):
     # Keep following the original IDs across the list's upcoming/live/results
     # sections. Revisit recent finished games too, to pick up score corrections.
     for key,g in old.items():games.setdefault(key,g)
+    # A valid off-season listing can contain only results outside the retention window.
+    if not games and not errors:
+        return [], []
+
     def one(g):
         g={**g,'source':'https://www.henduoqiu.com/bisai/'+g['id'].removeprefix('lanzhou-')}
         try:
