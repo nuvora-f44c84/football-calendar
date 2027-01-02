@@ -498,10 +498,10 @@
     }
   ],
   "source_success": {
-    "milan": "2027-01-01T22:12:06Z",
-    "lanzhou": "2027-01-01T22:12:06Z"
+    "milan": "2027-01-02T02:54:11Z",
+    "lanzhou": "2027-01-02T02:54:11Z"
   },
-  "checked_at": "2027-01-01T22:12:06Z",
+  "checked_at": "2027-01-02T02:54:11Z",
   "errors": {},
   "crosscheck_status": "ok"
 }
